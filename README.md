@@ -6,11 +6,17 @@
 
 *****
 
+2026.12.07 ***`Lower `*** **run:** 1m • **leg press:** 360x15x2 • **back extn:** 70x15x3 • **leg extn:** 15x3 • **leg curl:** 15x3 • **DB lunge:** 35x20x2  
+**Mon** - decent workout despite not feeling great following the weekend's festivities. **Tue** - 
+
+2026.12.06 ***`      `***   
+2026.12.05 ***`      `***   
+2026.12.04 ***`Cardio`*** **run:** 1m  
 2026.12.03 ***`Upper `*** **elpt:** 15 min • **BB OH press:** 155x10x4 • **lat pulldown:** 185x12x4 • **DB bench press:** 75x20x4 • **machine row:** 185x12x4  
 2026.12.02 ***`Cardio`*** **run:** 1m  
 2026.12.01 ***`Cardio`*** **elpt:** 15 min  
 2026.11.30 ***`Cardio`*** **run:** 1m  
-**Mon** - good run. **Tue** - good elliptical session. **Wed** - good run. **Thur** - good workout; everything felt strong; go up on OHP next week. **Fri** - 
+**Mon** - good run. **Tue** - good elliptical session. **Wed** - good run. **Thur** - good workout; everything felt strong; go up on OHP next week. **Fri** - good run. **Sat** - rest day. **Sun** - rest day. **Recap** - poor week. Total number of sets: 16.
 
 2026.11.29 ***`Upper `*** **run:** 1m • **shoulder press-smith:** 150x10x4 • **pullups:** 10x4 • **DB bench press:** 75x20x2 • **dips:** 10x2  
 2026.11.28 ***`Cardio`*** **run:** 1m  
