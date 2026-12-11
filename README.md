@@ -6,10 +6,12 @@
 
 *****
 
+2026.12.11 ***`Upper `*** **run:** 1m • **skull crushers:** 90x12x4 • **upright row:** 90x15x4 • **BB curl-rvs:** 80x10x4  
+2026.12.10 ***`Cardio`*** **elpt:** 15 min  
 2026.12.09 ***`Upper `*** **run:** 1m • **bench press:** 220x10x4 • **lat pulldown:** 185x12x4 • **machine row:** 185x12x4  
 2026.12.08 ***`Upper `*** **run:** 1m • **pullups:** 10x4 • **dips:** 15x10x4 • **ab wheel:** 20x4  
 2026.12.07 ***`Lower `*** **run:** 1m • **leg press:** 360x15x2 • **back extn:** 70x15x3 • **leg extn:** 15x3 • **leg curl:** 15x3 • **DB lunge:** 35x20x2  
-**Mon** - decent workout despite not feeling great following the weekend's festivities. **Tue** - decent workout despite not feeling great after sleeping poorly; pullups and dips both felt strong; add weight to both next week. **Wed** - good workout; felt strong; bench was moderate/heavy. **Thur** - 
+**Mon** - decent workout despite not feeling great following the weekend's festivities. **Tue** - decent workout despite not feeling great after sleeping poorly; pullups and dips both felt strong; add weight to both next week. **Wed** - good workout; felt strong; bench was moderate/heavy. **Thur** - good elliptical session. **Fri** - good workout. **Sat** - 
 
 2026.12.06 ***`      `***   
 2026.12.05 ***`      `***   
