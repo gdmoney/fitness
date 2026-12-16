@@ -6,8 +6,9 @@
 
 *****
 
+2026.12.15 ***`Lower `*** **run:** 1m • **DB front squat:** 90x10x4 • **DB lunge:** 45x10x4  
 2026.12.14 ***`Upper `*** **elpt:** 15 min • **BB OH press:** 165x10x2, 155x10x2 • **DB row-sngl:** 90x15x4 • **DB bench press:** 90x12x4  
-**Mon** - good workout; OHP was moderate/heavy; DB bench was light. **Tue** - 
+**Mon** - good workout; OHP was moderate/heavy; DB bench was light. **Tue** - light workout with Luka. **Wed** - 
 
 2026.12.13 ***`Cardio`*** **run:** 1m  
 2026.12.12 ***`Cardio`***   
