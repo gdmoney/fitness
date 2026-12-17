@@ -11,7 +11,6 @@
 - [ ]  BB bench press: 275x05
 - [ ]  BB bench press: 315x02
 - [ ]  DB bench press: 100x20
-- [ ]  DB bench press: 130x10
 - [ ]  BB OH press:    185x10
 - [ ]  BB OH press:    205x05
 - [ ]  SSB squat:         TBD
