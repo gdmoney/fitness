@@ -6,10 +6,13 @@
 
 *****
 
+2026.12.19 ***`Upper `*** **run:** 1m • **skull crushers:** 95x12x4 • **upright row:** 95x12x4 • **BB curl-rvs:** 75x12x4  
+2026.12.18 ***`Cardio`*** **elpt:** 15 min  
+2026.12.17 ***`Cardio`*** **run:** 1m  
 2026.12.16 ***`Upper `*** **elpt:** 15 min • **pullups:** 15x10x4 • **dips:** 25x10x4  
 2026.12.15 ***`Lower `*** **run:** 1m • **DB front squat:** 90x10x4 • **DB lunge:** 45x10x4  
 2026.12.14 ***`Upper `*** **elpt:** 15 min • **BB OH press:** 165x10x2, 155x10x2 • **DB row-sngl:** 90x15x4 • **DB bench press:** 90x12x4  
-**Mon** - good workout; OHP was moderate/heavy; DB bench was light. **Tue** - light workout with Luka. **Wed** - good workout; pullups felt a bit heavy; dips were moderate; stick to these weights for now. **Thur** - 
+**Mon** - good workout; OHP was moderate/heavy; DB bench was light. **Tue** - light workout with Luka. **Wed** - good workout; pullups felt a bit heavy; dips were moderate; stick to these weights for now. **Thur** - good run. **Fri** - good elliptical session. **Sat** - good workout; felt strong in the evening. **Sun** - 
 
 2026.12.13 ***`Cardio`*** **run:** 1m  
 2026.12.12 ***`Cardio`***   
