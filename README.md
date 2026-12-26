@@ -6,6 +6,10 @@
 
 *****
 
+
+2026.12.21 ***`      `***   
+
+2026.12.20 ***`Cardio`*** **run:** 1m  
 2026.12.19 ***`Upper `*** **run:** 1m • **skull crushers:** 95x12x4 • **upright row:** 95x12x4 • **BB curl-rvs:** 75x12x4  
 2026.12.18 ***`Cardio`*** **elpt:** 15 min  
 2026.12.17 ***`Cardio`*** **run:** 1m  
