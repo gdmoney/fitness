@@ -6,13 +6,17 @@
 
 *****
 
+
+
+
+2026.12.27 ***`Cardio`*** **run:** 1m  
 2026.12.26 ***`Cardio`*** **run:** 1m  
 2026.12.25 ***`Cardio`*** **run:** 1m  
 2026.12.24 ***`Cardio`*** **elpt:** 15 min  
 2026.12.23 ***`Lower `*** **run:** 1m • **leg press:** 360x15x3 • **back extn:** 80x15x3 • **leg extn:** 15x3 • **leg curl:** 15x3  
 2026.12.22 ***`Upper `*** **run:** 1m • **bench press:** 225x10x4 • **lat pulldown:** 185x15x4 • **DB OH press:** 55x15x4  
 2026.12.21 ***`      `***   
-**Mon** - rest day. **Tue** - good workout; bench felt strong. **Wed** - good workout. **Thur** - good elliptical session. **Fri** - good run. **Sat** - good run. **Sun** - 
+**Mon** - rest day. **Tue** - good workout; bench felt strong. **Wed** - good workout. **Thur** - good elliptical session. **Fri** - good run. **Sat** - good run. **Sun** - good run. **Recap** - poor week. Total number of sets: 24.
 
 2026.12.20 ***`Cardio`*** **run:** 1m  
 2026.12.19 ***`Upper `*** **run:** 1m • **skull crushers:** 95x12x4 • **upright row:** 95x12x4 • **BB curl-rvs:** 75x12x4  
