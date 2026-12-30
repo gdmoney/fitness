@@ -6,9 +6,10 @@
 
 *****
 
+2026.12.30 ***`Lower `*** **run:** 1m • **DB front squat:** 90x12x5 • **DB lunge:** 45x20x3  
 2026.12.29 ***`Upper `*** **run:** 1m • **pullups:** 25x8x4 • **tri pushdown:** 25x4 • **str-arm pulldown:** 20x2  
 2026.12.28 ***`Upper `*** **run:** 1m • **BB OH press:** 165x10x2, 155x10x2 • **DB row-sngl:** 90x15x4 • **DB bench press:** 90x12x4  
-**Mon** - good workout; OHP 165 was heavy and 155 was moderate; row and bench felt strong. **Tue** - good workout; pullups felt strong. **Wed** - 
+**Mon** - good workout; OHP 165 was heavy and 155 was moderate; row and bench felt strong. **Tue** - good workout; pullups felt strong. **Wed** - good workout; incorporate DB ront squat into the program. **Thur** - 
 
 2026.12.27 ***`Cardio`*** **run:** 1m  
 2026.12.26 ***`Cardio`*** **run:** 1m  
